@@ -1,0 +1,119 @@
+/* --- GLOBAL RESET & LAYOUT --- */
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: #f4f7f9; /* Soft dashboard background */
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  max-width: 1200px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+}
+
+/* --- HEADER --- */
+.header {
+  margin: 0;
+  padding: 20px 30px;
+  background-color: #1e293b; /* Sleek dark slate */
+  color: #f8fafc;
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  border-bottom: 4px solid #3b82f6; /* Blue accent line */
+}
+
+/* --- VISUALIZER BOARD --- */
+.visualizer-board {
+  position: relative;
+  flex: 1;
+  background-color: #fafbfc;
+  /* subtle dot pattern for a "canvas" feel */
+  background-image: radial-gradient(#e2e8f0 1px, transparent 1px);
+  background-size: 20px 20px;
+  border-bottom: 1px solid #e2e8f0;
+  overflow: hidden;
+}
+
+/* --- CONTROL PANEL --- */
+.control-panel {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 30px;
+  background-color: #ffffff;
+  border-top: 1px solid #e2e8f0;
+  gap: 20px;
+}
+
+.tools-section,
+.algo-section {
+  display: flex;
+  gap: 12px;
+}
+
+/* --- BUTTON STYLING --- */
+button {
+  padding: 10px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+/* Standard Algorithm Buttons */
+.algo-btn {
+  background-color: #3b82f6; /* Modern Blue */
+  color: white;
+  box-shadow: 0 4px 6px rgba(59, 130, 246, 0.2);
+}
+.algo-btn:hover {
+  background-color: #2563eb;
+}
+
+/* Secondary Actions (Reset Colors) */
+.secondary-btn {
+  background-color: #e2e8f0;
+  color: #475569;
+}
+.secondary-btn:hover {
+  background-color: #cbd5e1;
+}
+
+/* Danger Action (Clear Entire Graph) */
+.danger-btn {
+  background-color: #fee2e2;
+  color: #dc2626;
+}
+.danger-btn:hover {
+  background-color: #fecaca;
+}
+
+/* Tool Button (Draw Mode) */
+.tool-btn {
+  background-color: #f1f5f9;
+  color: #64748b;
+  border: 2px solid transparent;
+}
+.tool-btn.active {
+  background-color: #ecfdf5;
+  color: #059669;
+  border: 2px solid #34d399; /* Green border when active */
+}
